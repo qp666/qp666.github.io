@@ -24,7 +24,7 @@ export function Contact({ profile, education, social, pdf }: Props) {
   return (
     <section id="contact" className="scroll-mt-24 py-16 md:py-20 print-break">
       <div className="section-wrap">
-        <SectionHeader index="05" title="教育与联系" subtitle="欢迎进一步交流 · 随时可约面试" />
+        <SectionHeader index="06" title="教育与联系" subtitle="欢迎进一步交流 · 随时可约面试" />
 
         <motion.div
           className="grid gap-4 lg:grid-cols-3"

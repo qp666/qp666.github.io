@@ -6,6 +6,9 @@ import { ExpertiseSection } from "./components/ExpertiseSection";
 import { Contact } from "./components/Contact";
 import { resume } from "./data/resume";
 
+const Extensions = lazy(() =>
+  import("./components/Extensions").then((m) => ({ default: m.Extensions })),
+);
 const SkillRadarChart = lazy(() =>
   import("./components/SkillRadarChart").then((m) => ({ default: m.SkillRadarChart })),
 );
@@ -27,9 +30,12 @@ export default function App() {
       <div className="relative min-h-screen">
         <Nav pdf={resume.pdf} name={resume.profile.name} />
         <main>
-          <Hero profile={resume.profile} social={resume.social} pdf={resume.pdf} />
+          <Hero profile={resume.profile} social={resume.social} />
           <StatsBar stats={resume.stats} />
           <ExpertiseSection items={resume.expertise} />
+          <Suspense fallback={<SectionFallback />}>
+            <Extensions items={resume.extensions} />
+          </Suspense>
           <Suspense fallback={<SectionFallback />}>
             <SkillRadarChart
               skills={resume.skills.radar}

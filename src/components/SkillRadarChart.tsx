@@ -48,7 +48,7 @@ export function SkillRadarChart({ skills, categories, tags }: Props) {
   return (
     <section id="skills" className="scroll-mt-24 py-16 md:py-20 print-break">
       <div className="section-wrap">
-        <SectionHeader index="02" title="技能图谱" subtitle="技术雷达 · 分类技能栈 · 工程实践覆盖" />
+        <SectionHeader index="03" title="技能图谱" subtitle="技术雷达 · 分类技能栈 · 工程实践覆盖" />
 
         <div className="grid items-start gap-10 lg:grid-cols-2 lg:gap-14">
           <motion.div

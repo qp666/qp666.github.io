@@ -62,10 +62,21 @@ export interface Project {
   links: { demo: string; repo: string };
 }
 
+export interface Extension {
+  id: string;
+  name: string;
+  version: string;
+  pitch: string;
+  points: [string, string, string];
+  repo: string;
+  store?: string;
+}
+
 export interface ResumeData {
   profile: Profile;
   pdf: { url: string; filename: string };
   stats: Stat[];
+  extensions: Extension[];
   expertise: Expertise[];
   skills: {
     radar: SkillRadar[];

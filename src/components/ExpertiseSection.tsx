@@ -22,7 +22,7 @@ export function ExpertiseSection({ items }: Props) {
         <SectionHeader
           index="01"
           title="核心能力"
-          subtitle="开源贡献 · Vue 跨端 · AI 应用 · 工程化性能"
+          subtitle="开源贡献 · Vue / React · Chrome 扩展 · 电商 AI 作图"
         />
 
         <motion.div

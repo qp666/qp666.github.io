@@ -5,10 +5,9 @@ import type { Profile, ResumeData } from "../types";
 interface Props {
   profile: Profile;
   social: ResumeData["social"];
-  pdf: ResumeData["pdf"];
 }
 
-export function Hero({ profile, social, pdf }: Props) {
+export function Hero({ profile, social }: Props) {
   return (
     <section className="relative overflow-hidden pt-32 pb-16 md:pt-40 md:pb-24">
       <div className="section-wrap">
@@ -69,9 +68,6 @@ export function Hero({ profile, social, pdf }: Props) {
             <p className="relative text-sm leading-[1.8] text-body md:text-base">{profile.summary}</p>
 
             <div className="no-print relative mt-8 flex flex-wrap gap-3">
-              <a href={pdf.url} download={pdf.filename} className="btn-primary rounded-xl px-6 py-3 text-sm">
-                下载简历 PDF
-              </a>
               {social.github && (
                 <a
                   href={social.github}

@@ -1,16 +1,16 @@
 {
   "profile": {
     "name": "卿鹏",
-    "title": "前端开发工程师 · Vue 跨端与开源实践",
-    "tagline": "8 年 Web 前端 · 向 10w+ Star 仓库合入 PR · UniApp 多端与 AI 应用落地",
+    "title": "前端开发工程师 · Vue / React · BeePOP · Chrome 扩展",
+    "tagline": "8 年 Web 前端 · Vue 与 React · BeePOP 电商 AI 作图 · Chrome 扩展 5000+",
     "phone": "18960903219",
     "email": "qp66797@163.com",
     "location": "深圳",
     "experienceYears": "8",
     "salary": "面议",
-    "intents": ["Web 前端开发", "全职"],
+    "intents": ["Web 前端开发", "全职", "谷歌独立开发者"],
     "politicalStatus": "党员",
-    "summary": "8 年前端开发经验，覆盖 PC / H5 / 小程序 / App 多端交付。向 Element Plus、axios 等合计 10w+ Star 的仓库提交并合入 PR；UniApp 插件市场发布「车牌号输入」，下载 2000+、长居下载榜前 3。掘金优秀创作者（20+ 首页推荐，阅读 8w+），CSDN「创作能手」（阅读 6w+，文章收录 Vue 社区、华为开发者社区）。熟悉 Vue2/3、UniApp、工程化与实时通信，追求组件复用、性能与可维护性。"
+    "summary": "8 年前端开发经验，覆盖 PC / H5 / 小程序 / App 多端交付。2025.10 至今就职深圳蜂智科技有限公司，负责 BeePOP 电商 AI 作图产品站（Vue3 + Vite/Rolldown）与多语言官网（React 19 + Next.js 16 + Payload CMS），覆盖生图画布、Listing 文案、订阅计费与营销转化。以谷歌独立开发者身份发布 WebVideoSpeed、WebStorage Pro、WebEdit 三款 Chrome 扩展，累计安装 5000+。向 Element Plus、axios 等合计 10w+ Star 的仓库提交并合入 PR；UniApp 插件市场「车牌号输入」下载 2000+。"
   },
   "pdf": {
     "url": "/卿鹏-前端开发工程师.pdf",
@@ -18,9 +18,51 @@
   },
   "stats": [
     { "label": "从业年限", "value": "8", "unit": "年", "hint": "2017 至今" },
-    { "label": "核心项目", "value": "7", "unit": "个", "hint": "AI / 多端 / B 端" },
+    { "label": "核心项目", "value": "9", "unit": "个", "hint": "电商 AI / 税务 AI / 多端" },
+    { "label": "扩展安装", "value": "5000+", "unit": "", "hint": "3 款 Chrome 扩展" },
     { "label": "开源影响", "value": "10w+", "unit": "Star", "hint": "向 Element Plus、axios 等仓库合入 PR" },
     { "label": "内容阅读", "value": "14w+", "unit": "", "hint": "掘金 8w+ · CSDN 6w+" }
+  ],
+  "extensions": [
+    {
+      "id": "webvideospeed",
+      "name": "WebVideoSpeed",
+      "version": "1.0.0",
+      "pitch": "网页视频控制器：倍速、播放和 15 秒跳转。",
+      "points": [
+        "12 档倍速点选，默认 1.0x 并记住上次选择",
+        "播放 / 暂停，回退、前进各 15 秒",
+        "识别 video、B 站 bwp-video 与 iframe 播放器"
+      ],
+      "repo": "https://github.com/qp666/WebVideoSpeed",
+      "store": "https://chromewebstore.google.com/detail/webvideospeed/odmlaolbcmdhkbdkelobbocgnjbadefg?hl=zh-CN"
+    },
+    {
+      "id": "webstorage-pro",
+      "name": "WebStorage Pro",
+      "version": "1.1.0",
+      "pitch": "可视化读写当前页 localStorage / sessionStorage。",
+      "points": [
+        "搜索、增删改、批量导入与多选导出",
+        "监听页面 Storage 变化，高风险操作 10 秒可撤销",
+        "支持弹窗与侧边栏固定，深色 / 浅色主题"
+      ],
+      "repo": "https://github.com/qp666/WebStorage-Pro",
+      "store": "https://chromewebstore.google.com/detail/webstorage-pro/cdcpafgcoglpjhagdiaagdcdgblmcmpi?hl=zh-CN"
+    },
+    {
+      "id": "webedit",
+      "name": "WebEdit",
+      "version": "1.0.1",
+      "pitch": "在任意网页开启自由编辑，改完即见。",
+      "points": [
+        "工具栏图标一键开关编辑模式",
+        "右键菜单开启或关闭编辑",
+        "快捷键 Alt + Shift + D 快速切换"
+      ],
+      "repo": "https://github.com/qp666/WebEdit",
+      "store": "https://chromewebstore.google.com/detail/webedit/mddlakfedabijiomdpkghonaoemlfdmp?hl=zh-CN"
+    }
   ],
   "expertise": [
     {
@@ -36,13 +78,13 @@
     },
     {
       "id": "frontend",
-      "title": "Vue 与跨端架构",
+      "title": "Vue / React 与跨端",
       "accent": "amber",
-      "description": "精通 Vue2/3 与 UniApp，一套代码覆盖 PC、H5、小程序与 App。",
+      "description": "产品站用 Vue3，官网用 React 19 + Next.js 16；UniApp 覆盖 PC、H5、小程序与 App。",
       "points": [
-        "深入 MVVM、生命周期、组件通信；熟练 Vue-Router、Vuex、Pinia、Axios",
-        "UniApp + Vue3 + TS 多端编译，样式与交互按需注入，代码复用率 80%",
-        "微信 / 支付宝 H5、微信小程序、公众号实战，熟悉 HBuilderX 工具链"
+        "BeePOP 官网：React 19 + Next.js 16 App Router + Payload CMS + next-intl",
+        "BeePOP 产品站：Vue3 + Vite/Rolldown + shadcn-vue；熟悉 Vue-Router、Pinia、Axios",
+        "UniApp + Vue3 + TS 多端编译，样式与交互按需注入，代码复用率 80%"
       ]
     },
     {
@@ -51,9 +93,9 @@
       "accent": "sky",
       "description": "将流式对话、Markdown 超集与支付登录接入真实税务业务。",
       "points": [
+        "BeePOP：Konva 多语种生图画布、SSE 对话出图与 Listing 文案工作流",
         "TaxMind：EventSource 打字机 Hook，支持中断、重问、续答与断线重连",
-        "Markdown 超集渲染：LaTeX、Mermaid、HTML 预览、代码高亮",
-        "CRM 接入文心一言，实现需求分类与智能化办公"
+        "Markdown 超集渲染：LaTeX、Mermaid、HTML 预览、代码高亮"
       ]
     },
     {
@@ -62,9 +104,9 @@
       "accent": "violet",
       "description": "构建规范、体积治理与多端可视化交付，保障首屏与稳定性。",
       "points": [
+        "BeePOP：Protobuf 代码生成、OSS/CDN 共享静态资源、GA4 Tag Gateway",
         "小程序分包 + 动态引入，主包压至 1.4M，首屏 0.9s",
-        "熟悉 Webpack / Vite、Git 规范、Charles / Spy-Debugger 等调试抓包",
-        "Node18 + Puppeteer 无头渲染 PDF，税局报告平均 10s 出件"
+        "熟悉 Webpack / Vite / Rolldown、Git 规范、Charles / Spy-Debugger 等调试抓包"
       ]
     },
     {
@@ -81,29 +123,29 @@
   ],
   "skills": {
     "radar": [
-      { "subject": "Vue 生态", "score": 5, "projects": ["TaxMind", "CRM", "商界大讲堂"] },
+      { "subject": "Vue 生态", "score": 5, "projects": ["BeePOP 产品站", "TaxMind", "CRM"] },
+      { "subject": "React / Next.js", "score": 5, "projects": ["BeePOP 官网", "Payload CMS", "next-intl"] },
       { "subject": "跨端 UniApp", "score": 5, "projects": ["TaxMind", "云鹏报告", "车牌插件"] },
-      { "subject": "工程化", "score": 4, "projects": ["Vite", "分包 1.4M", "Git 规范"] },
-      { "subject": "AI 应用", "score": 4, "projects": ["SSE 打字机", "文心一言", "Markdown 超集"] },
-      { "subject": "可视化", "score": 4, "projects": ["ECharts", "云鹏 PDF", "DataV"] },
-      { "subject": "AI 工具", "score": 4, "projects": ["Cursor", "Claude Code", "Codex"] }
+      { "subject": "工程化", "score": 5, "projects": ["Vite/Rolldown", "OSS/CDN", "Protobuf"] },
+      { "subject": "AI 应用", "score": 5, "projects": ["BeePOP 生图", "SSE 打字机", "Listing 文案"] },
+      { "subject": "AI 工具", "score": 5, "projects": ["Cursor", "Claude Code", "Codex"] }
     ],
     "categories": [
       {
         "name": "前端",
-        "items": ["TypeScript", "Vue2", "Vue3", "Vue-Router", "Vuex", "Pinia", "Vite", "Webpack", "Tailwind CSS", "UnoCSS"]
+        "items": ["TypeScript", "Vue2", "Vue3", "React", "Next.js", "Vue-Router", "Vuex", "Pinia", "Vite", "Rolldown", "Webpack", "Tailwind CSS", "UnoCSS"]
       },
       {
         "name": "跨端 & UI",
-        "items": ["UniApp", "微信小程序", "微信公众号", "支付宝 H5", "Element Plus", "Vant", "Wot-UI"]
+        "items": ["UniApp", "微信小程序", "微信公众号", "支付宝 H5", "shadcn-vue", "Element Plus", "Vant", "Wot-UI"]
       },
       {
         "name": "实时 & 可视化",
-        "items": ["Axios", "WebSocket", "SSE", "ECharts", "Chart.js", "DataV", "html2canvas", "Puppeteer"]
+        "items": ["Axios", "WebSocket", "SSE", "Konva", "ECharts", "Chart.js", "DataV", "html2canvas", "Puppeteer"]
       },
       {
         "name": "工程 & 服务",
-        "items": ["Git", "Mock.js", "Node.js", "Express", "Nuxt4", "Monorepo", "HBuilderX", "Charles"]
+        "items": ["Git", "Protobuf", "Payload CMS", "PostHog", "GA4", "Node.js", "Express", "Nuxt4", "Monorepo", "Chrome Extension", "Manifest V3"]
       },
       {
         "name": "AI 工具",
@@ -111,18 +153,37 @@
       }
     ],
     "tags": [
-      "TypeScript", "Vue3", "UniApp", "Pinia", "Vite", "UnoCSS",
-      "Element Plus", "Wot-UI", "SSE", "WebSocket", "ECharts",
-      "Nuxt4", "微信小程序", "开源贡献",
+      "TypeScript", "Vue3", "React", "Next.js", "UniApp", "Pinia", "Vite", "Rolldown",
+      "shadcn-vue", "Konva", "SSE", "Protobuf", "Payload CMS",
+      "PostHog", "Chrome Extension", "开源贡献",
       "Cursor", "Trae", "Claude Code", "ChatGPT", "Gemini"
     ]
   },
   "experience": [
     {
+      "id": "fengzhi",
+      "company": "深圳蜂智科技有限公司",
+      "role": "前端开发工程师 · 负责 BeePOP 产品站 / 官网",
+      "period": "2025.10 - 至今",
+      "tags": ["frontend", "ai"],
+      "highlights": [
+        "负责 BeePOP 电商 AI 作图产品站与多语言官网前端",
+        "产品站：Vue3 + Vite/Rolldown 生图画布、Listing 文案、订阅积分与团队协作",
+        "官网：React 19 + Next.js 16 + Payload CMS，8 语言营销站并导流至 app.beepop.ai",
+        "计费闭环覆盖 Dodo Checkout 与支付宝回跳，导出按订阅 / 积分门禁"
+      ],
+      "achievements": [
+        "生图 + Listing 文案双工作流上线 app.beepop.ai",
+        "国际 beepop.ai / 国内 beepop.net 双站与单镜像站点切换",
+        "GA4 Tag Gateway、PostHog 与官网归因链路对齐"
+      ],
+      "stack": ["Vue3", "React 19", "Next.js 16", "TypeScript", "Vite", "Rolldown", "Pinia", "shadcn-vue", "Konva", "Payload CMS", "Protobuf"]
+    },
+    {
       "id": "dashui",
       "company": "深圳答税科技有限公司",
       "role": "前端开发工程师 · 独立负责 TaxMind / 云鹏多端",
-      "period": "2024.11 - 至今",
+      "period": "2024.11 - 2025.10",
       "tags": ["frontend", "ai"],
       "highlights": [
         "独立负责 TaxMind 智能税务咨询多端（H5 / 小程序 / App）与云鹏风险报告",
@@ -197,10 +258,46 @@
   ],
   "projects": [
     {
+      "id": "beepop-web",
+      "name": "BeePOP 智能作图平台",
+      "role": "深圳蜂智科技有限公司 · 前端",
+      "period": "2025.10 - 至今",
+      "description": "面向电商卖家的 AI 商品图与 Amazon Listing 文案 SaaS。Vue3 产品站覆盖生图画布、文案工作流、订阅积分与团队协作，线上 app.beepop.ai。",
+      "stack": ["Vue3", "TypeScript", "Vite", "Rolldown", "Pinia", "Tailwind CSS", "shadcn-vue", "Konva", "vue-i18n", "Protobuf", "Dodo", "PostHog"],
+      "highlights": [
+        "生图工作台：Konva 多语种画布、SSE 对话出图、素材预处理、局部编辑与图片编排",
+        "Listing 文案：Process/Step 流式生成与多语种结果编辑，企业空间支持 Excel 批量建项",
+        "计费闭环：Dodo Checkout + 支付宝回跳，订阅 / 积分门禁覆盖 HD / 2K 分级导出",
+        "工程化：Protobuf 代码生成、env 编译期内联、OSS/CDN 共享静态资源与 dist 体积预算",
+        "观测与质量：GA4 同域 Tag Gateway、PostHog、web-vitals 打分；Vitest / Playwright 主流程测试"
+      ],
+      "achievements": ["生图 + Listing 文案双工作流", "Dodo / 支付宝订阅积分", "单镜像国内 / 国际双站"],
+      "metrics": ["Konva 画布", "SSE 生图", "Dodo + 支付宝"],
+      "links": { "demo": "https://app.beepop.ai", "repo": "" }
+    },
+    {
+      "id": "beepop-official",
+      "name": "BeePOP 官方网站",
+      "role": "深圳蜂智科技有限公司 · 前端",
+      "period": "2026.04 - 至今",
+      "description": "BeePOP 多语言营销站。React 19 + Next.js 16 App Router 承载首页、定价、Blog、Use Cases 与文档，CMS 运营内容，并把流量带归因参数导到 app.beepop.ai。",
+      "stack": ["Next.js 16", "React 19", "TypeScript", "Tailwind CSS", "next-intl", "Payload CMS", "Fumadocs", "PostHog", "GA4"],
+      "highlights": [
+        "8 语言营销站 + 国际 beepop.ai / 国内 beepop.net 双域名策略",
+        "Payload 驱动 Blog / Updates / Use Cases / 定价矩阵；Fumadocs 承载产品文档",
+        "首页 Hero 上传后通过 URL 与 postMessage 交给产品站继续创作",
+        "SEO：分片 sitemap、hreflang、ISR；GA4 / PostHog / 百度统计与产品站归因对齐",
+        "浏览器端 BeeCutout 抠图（ONNX / MediaPipe），Docker 区分 test / prod 构建"
+      ],
+      "achievements": ["8 语言 + 双站", "CMS 内容运营", "官网到产品站转化链路"],
+      "metrics": ["8 语言", "Payload CMS", "beepop.ai"],
+      "links": { "demo": "https://beepop.ai", "repo": "" }
+    },
+    {
       "id": "taxmind",
       "name": "答税 TaxMind 智能 AI",
       "role": "独立负责多端",
-      "period": "2024.11 - 至今",
+      "period": "2024.11 - 2025.10",
       "description": "税务咨询 AI 问答产品。一套 UniApp + Vue3 代码覆盖 PC / H5 / 小程序 / App，把流式对话、登录和支付做成可复用闭环。",
       "stack": ["UniApp", "Vue3", "TypeScript", "Vite", "Wot-UI", "Element Plus", "UnoCSS", "Pinia"],
       "highlights": [
@@ -218,7 +315,7 @@
       "id": "yunpeng",
       "name": "答税云鹏报告",
       "role": "独立负责多端",
-      "period": "2024.11 - 至今",
+      "period": "2024.11 - 2025.10",
       "description": "税局数据一键抓取，生成可溯源 PDF 风险报告。PC 用 Nuxt4 做 SEO 与首屏，H5 用 UniApp，Monorepo 共用 TS / Pinia / UnoCSS。",
       "stack": ["Monorepo", "UniApp", "Nuxt4", "Vite", "Wot-UI", "Element Plus", "UnoCSS", "Pinia"],
       "highlights": [

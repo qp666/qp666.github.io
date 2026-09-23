@@ -4,6 +4,7 @@ import { useTheme } from "../lib/theme";
 import type { ResumeData } from "../types";
 
 const NAV_ITEMS = [
+  { id: "extensions", label: "插件" },
   { id: "skills", label: "技能" },
   { id: "experience", label: "经历" },
   { id: "projects", label: "项目" },
@@ -101,7 +102,7 @@ export function Nav({ pdf, name }: { pdf: ResumeData["pdf"]; name: string }) {
             )}
           </button>
           <a href={pdf.url} download={pdf.filename} className="btn-primary relative ml-0.5 rounded-full px-3 py-1.5 text-xs sm:ml-1 sm:px-4 sm:text-sm">
-            PDF
+            下载 PDF
           </a>
         </nav>
       </div>
