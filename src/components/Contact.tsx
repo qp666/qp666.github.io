@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
 import { SectionHeader } from "./SectionHeader";
+import { Interests } from "./Interests";
 import { fadeUp } from "../lib/motion";
 import type { Profile, ResumeData } from "../types";
 
@@ -24,7 +25,7 @@ export function Contact({ profile, education, social, pdf }: Props) {
   return (
     <section id="contact" className="scroll-mt-24 py-16 md:py-20 print-break">
       <div className="section-wrap">
-        <SectionHeader index="07" title="教育与联系" subtitle="欢迎进一步交流 · 随时可约面试" />
+        <SectionHeader index="06" title="教育与联系" subtitle="欢迎进一步交流 · 随时可约面试" />
 
         <motion.div
           className="grid gap-4 lg:grid-cols-3"
@@ -104,6 +105,7 @@ export function Contact({ profile, education, social, pdf }: Props) {
             })}
           </motion.div>
         )}
+        <Interests />
       </div>
     </section>
   );
