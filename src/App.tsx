@@ -4,6 +4,7 @@ import { Hero } from "./components/Hero";
 import { StatsBar } from "./components/StatsBar";
 import { ExpertiseSection } from "./components/ExpertiseSection";
 import { Contact } from "./components/Contact";
+import { Interests } from "./components/Interests";
 import { resume } from "./data/resume";
 
 const Extensions = lazy(() =>
@@ -49,6 +50,7 @@ export default function App() {
           <Suspense fallback={<SectionFallback />}>
             <Projects projects={resume.projects} />
           </Suspense>
+          <Interests />
           <Contact
             profile={resume.profile}
             education={resume.education}

@@ -8,6 +8,7 @@ const NAV_ITEMS = [
   { id: "skills", label: "技能" },
   { id: "experience", label: "经历" },
   { id: "projects", label: "项目" },
+  { id: "interests", label: "兴趣" },
   { id: "contact", label: "联系" },
 ];
 
