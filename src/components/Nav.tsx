@@ -13,6 +13,7 @@ const NAV_ITEMS = [
 
 export function Nav({ pdf, name }: { pdf: ResumeData["pdf"]; name: string }) {
   const { dark, toggle } = useTheme();
+  const canPreviewPdf = ["localhost", "127.0.0.1", "[::1]"].includes(window.location.hostname);
   const [active, setActive] = useState("");
   const [scrolled, setScrolled] = useState(false);
 
@@ -52,20 +53,24 @@ export function Nav({ pdf, name }: { pdf: ResumeData["pdf"]; name: string }) {
 
   return (
     <motion.header
-      className={`no-print fixed top-0 right-0 left-0 z-50 transition-all duration-300 ${scrolled ? "py-3" : "py-5"}`}
+      className={`no-print fixed top-0 right-0 left-0 z-50 transition-[padding] duration-300 ${scrolled ? "py-3" : "py-5"}`}
       initial={{ y: -60, opacity: 0 }}
       animate={{ y: 0, opacity: 1 }}
       transition={{ duration: 0.5 }}
     >
-      <div className={`section-wrap flex items-center justify-between transition-all [&_a]:cursor-pointer [&_button]:cursor-pointer ${scrolled ? "glass rounded-2xl px-4 py-2.5 md:px-5" : ""}`}>
+      <div className={`section-wrap relative isolate flex items-center justify-between transition-[padding] duration-300 [&_a]:cursor-pointer [&_button]:cursor-pointer ${scrolled ? "px-4 py-2.5 md:px-5" : ""}`}>
+        <div
+          aria-hidden="true"
+          className={`glass pointer-events-none absolute inset-0 -z-10 rounded-2xl transition-opacity duration-300 ${scrolled ? "opacity-100" : "opacity-0"}`}
+        />
         <button
           onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
-          className="logo-text rounded-md text-sm font-semibold"
+          className="logo-text shrink-0 rounded-md text-sm font-semibold"
         >
           {name}
         </button>
 
-        <nav className="flex items-center gap-0.5 sm:gap-1">
+        <nav className="flex flex-wrap items-center justify-end gap-0.5 sm:gap-1">
           {NAV_ITEMS.map((item) => (
             <button
               key={item.id}
@@ -101,9 +106,21 @@ export function Nav({ pdf, name }: { pdf: ResumeData["pdf"]; name: string }) {
               </svg>
             )}
           </button>
-          <a href={pdf.url} download={pdf.filename} className="btn-primary relative ml-0.5 rounded-full px-3 py-1.5 text-xs sm:ml-1 sm:px-4 sm:text-sm">
-            下载 PDF
-          </a>
+          <div className="ml-0.5 flex shrink-0 items-center gap-1 sm:ml-1">
+            {canPreviewPdf && (
+              <a
+                href={pdf.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn-ghost whitespace-nowrap rounded-full px-3 py-1.5 text-xs sm:px-4 sm:text-sm"
+              >
+                预览 PDF
+              </a>
+            )}
+            <a href={pdf.url} download={pdf.filename} className="btn-primary relative whitespace-nowrap rounded-full px-3 py-1.5 text-xs sm:px-4 sm:text-sm">
+              下载 PDF
+            </a>
+          </div>
         </nav>
       </div>
     </motion.header>

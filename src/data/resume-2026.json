@@ -1,24 +1,30 @@
 {
   "profile": {
     "name": "卿鹏",
-    "title": "前端开发工程师 · Vue / React · BeePOP · Chrome 扩展",
-    "tagline": "8 年 Web 前端 · Vue 与 React · BeePOP 电商 AI 作图 · Chrome 扩展 5000+",
+    "title": "AI 全栈开发工程师",
+    "tagline": "8 年 Web 开发经验 · AI 应用与 SaaS 交付 · Vue / React / Node.js",
     "phone": "18960903219",
     "email": "qp66797@163.com",
     "location": "深圳",
     "experienceYears": "8",
     "salary": "面议",
-    "intents": ["Web 前端开发", "全职", "谷歌独立开发者"],
+    "intents": ["AI 全栈开发", "全职", "Chrome 扩展独立开发"],
     "politicalStatus": "党员",
-    "summary": "8 年前端开发经验，覆盖 PC / H5 / 小程序 / App 多端交付。2025.10 至今就职深圳蜂智科技有限公司，负责 BeePOP 电商 AI 作图产品站（Vue3 + Vite/Rolldown）与多语言官网（React 19 + Next.js 16 + Payload CMS），覆盖生图画布、Listing 文案、订阅计费与营销转化。以谷歌独立开发者身份发布 WebVideoSpeed、WebStorage Pro、WebEdit 三款 Chrome 扩展，累计安装 5000+。向 Element Plus、axios 等合计 10w+ Star 的仓库提交并合入 PR；UniApp 插件市场「车牌号输入」下载 2000+。"
+    "summary": [
+      "8 年 Web 开发经验，聚焦 AI 应用与 SaaS 全栈交付，覆盖 PC、H5、小程序和 App。",
+      "以 Vue、React 和 TypeScript 构建用户端，具备 Next.js 与 Payload CMS 内容服务、Node.js 与 Puppeteer 服务端 PDF 渲染、SSE / WebSocket 接口集成实践。在 BeePOP 落地 AI 生图、Listing 文案、订阅计费与多语言官网。",
+      "熟练使用 WorkBuddy、Cursor、Trae、Grok、Codex 和 Claude Code，辅助方案分析、代码实现、调试与测试。",
+      "给 Element Plus、axios 等开源项目贡献过代码和文档，部分改动已合入。",
+      "独立开发并发布 WebVideoSpeed、WebStorage Pro、WebEdit 三款 Chrome 扩展，累计安装 5000+。"
+    ]
   },
   "pdf": {
-    "url": "/卿鹏-前端开发工程师.pdf",
-    "filename": "卿鹏-前端开发工程师.pdf"
+    "url": "/resume.pdf",
+    "filename": "卿鹏-AI全栈开发工程师.pdf"
   },
   "stats": [
     { "label": "从业年限", "value": "8", "unit": "年", "hint": "2017 至今" },
-    { "label": "核心项目", "value": "9", "unit": "个", "hint": "电商 AI / 税务 AI / 多端" },
+    { "label": "工作项目", "value": "9", "unit": "个", "hint": "电商 AI / 税务 AI / 多端" },
     { "label": "扩展安装", "value": "5000+", "unit": "", "hint": "3 款 Chrome 扩展" },
     { "label": "开源影响", "value": "10w+", "unit": "Star", "hint": "向 Element Plus、axios 等仓库合入 PR" },
     { "label": "内容阅读", "value": "14w+", "unit": "", "hint": "掘金 8w+ · CSDN 6w+" }
@@ -69,11 +75,10 @@
       "id": "oss",
       "title": "开源贡献",
       "accent": "rose",
-      "description": "向高星国际开源与国内插件生态持续贡献，覆盖兼容性、文档与组件能力。",
+      "description": "给 Element Plus、axios 等开源项目贡献过代码和文档，部分改动已合入。",
       "points": [
-        "向 Element Plus、axios 等合计 10w+ Star 的仓库提交并合入 PR",
-        "覆盖组件兼容性优化、API 文档完善，推动开源生态完善",
-        "UniApp 插件市场「车牌号输入」下载 2000+，长居下载榜前 3"
+        "改进组件兼容性，补充 API 文档",
+        "独立开发 UniApp「车牌号输入」插件，累计下载 2000+ 次，长居下载榜前 3"
       ]
     },
     {
@@ -91,11 +96,32 @@
       "id": "ai",
       "title": "AI 应用落地",
       "accent": "sky",
-      "description": "将流式对话、Markdown 超集与支付登录接入真实税务业务。",
+      "description": "在电商作图与税务咨询场景落地 AI 生成、流式交互和结果渲染。",
       "points": [
         "BeePOP：Konva 多语种生图画布、SSE 对话出图与 Listing 文案工作流",
         "TaxMind：EventSource 打字机 Hook，支持中断、重问、续答与断线重连",
         "Markdown 超集渲染：LaTeX、Mermaid、HTML 预览、代码高亮"
+      ]
+    },
+    {
+      "id": "fullstack",
+      "title": "全栈开发与服务集成",
+      "accent": "emerald",
+      "description": "从多端界面到内容服务、服务端渲染与第三方接口集成，交付完整业务流程。",
+      "points": [
+        "Next.js App Router + Payload CMS 支撑 BeePOP 多语言官网、内容运营与定价展示",
+        "Node.js + Puppeteer 在服务端生成可溯源 PDF 风险报告，平均 10 秒出件",
+        "对接 SSE / WebSocket、登录授权与第三方支付，覆盖 AI 流式交互、状态推送和订阅计费"
+      ]
+    },
+    {
+      "id": "ai-tools",
+      "title": "AI 辅助开发",
+      "accent": "rose",
+      "description": "熟练使用 WorkBuddy、Cursor、Trae、Grok、Codex 和 Claude Code，将 AI 工具用于日常研发。",
+      "points": [
+        "使用 WorkBuddy、Grok 辅助技术资料梳理、方案对比与问题分析",
+        "使用 Cursor、Codex、Claude Code 辅助代码阅读、功能实现、重构与测试，并通过代码审查和运行验证确认结果"
       ]
     },
     {
@@ -124,11 +150,11 @@
   "skills": {
     "radar": [
       { "subject": "Vue 生态", "score": 5, "projects": ["BeePOP 产品站", "TaxMind", "CRM"] },
-      { "subject": "React / Next.js", "score": 5, "projects": ["BeePOP 官网", "Payload CMS", "next-intl"] },
+      { "subject": "服务端与集成", "score": 5, "projects": ["Next.js / Payload CMS", "Node.js / Puppeteer", "支付与实时接口"] },
       { "subject": "跨端 UniApp", "score": 5, "projects": ["TaxMind", "云鹏报告", "车牌插件"] },
       { "subject": "工程化", "score": 5, "projects": ["Vite/Rolldown", "OSS/CDN", "Protobuf"] },
       { "subject": "AI 应用", "score": 5, "projects": ["BeePOP 生图", "SSE 打字机", "Listing 文案"] },
-      { "subject": "AI 工具", "score": 5, "projects": ["Cursor", "Claude Code", "Codex"] }
+      { "subject": "AI 工具", "score": 5, "projects": ["WorkBuddy", "Cursor", "Trae", "Grok", "Codex", "Claude Code"] }
     ],
     "categories": [
       {
@@ -144,30 +170,34 @@
         "items": ["Axios", "WebSocket", "SSE", "Konva", "ECharts", "Chart.js", "DataV", "html2canvas", "Puppeteer"]
       },
       {
-        "name": "工程 & 服务",
-        "items": ["Git", "Protobuf", "Payload CMS", "PostHog", "GA4", "Node.js", "Express", "Nuxt4", "Monorepo", "Chrome Extension", "Manifest V3"]
+        "name": "服务端 & 集成",
+        "items": ["Node.js", "Express", "Next.js App Router", "Nuxt4", "Payload CMS", "Puppeteer", "Protobuf", "Dodo Checkout", "支付宝支付"]
+      },
+      {
+        "name": "工程 & 交付",
+        "items": ["Git", "Docker", "OSS/CDN", "Monorepo", "Vitest", "Playwright", "PostHog", "GA4", "Chrome Extension", "Manifest V3"]
       },
       {
         "name": "AI 工具",
-        "items": ["Cursor", "Trae", "WorkBuddy", "Codex", "Claude Code", "ChatGPT", "Gemini", "Grok"]
+        "items": ["WorkBuddy", "Cursor", "Grok", "Codex", "Claude Code", "Trae", "ChatGPT"]
       }
     ],
     "tags": [
       "TypeScript", "Vue3", "React", "Next.js", "UniApp", "Pinia", "Vite", "Rolldown",
       "shadcn-vue", "Konva", "SSE", "Protobuf", "Payload CMS",
       "PostHog", "Chrome Extension", "开源贡献",
-      "Cursor", "Trae", "Claude Code", "ChatGPT", "Gemini"
+      "Node.js", "WorkBuddy", "Cursor", "Grok", "Codex", "Claude Code"
     ]
   },
   "experience": [
     {
       "id": "fengzhi",
       "company": "深圳蜂智科技有限公司",
-      "role": "前端开发工程师 · 负责 BeePOP 产品站 / 官网",
+      "role": "AI 全栈开发工程师 · BeePOP 产品站 / 官网",
       "period": "2025.10 - 至今",
       "tags": ["frontend", "ai"],
       "highlights": [
-        "负责 BeePOP 电商 AI 作图产品站与多语言官网前端",
+        "负责 BeePOP 电商 AI 作图产品站与多语言官网交付，覆盖生成流程、内容服务和第三方支付集成",
         "产品站：Vue3 + Vite/Rolldown 生图画布、Listing 文案、订阅积分与团队协作",
         "官网：React 19 + Next.js 16 + Payload CMS，8 语言营销站并导流至 app.beepop.ai",
         "计费闭环覆盖 Dodo Checkout 与支付宝回跳，导出按订阅 / 积分门禁"
@@ -182,7 +212,7 @@
     {
       "id": "dashui",
       "company": "深圳答税科技有限公司",
-      "role": "前端开发工程师 · 独立负责 TaxMind / 云鹏多端",
+      "role": "AI 全栈开发工程师 · 独立负责 TaxMind / 云鹏多端",
       "period": "2024.11 - 2025.10",
       "tags": ["frontend", "ai"],
       "highlights": [
@@ -260,7 +290,7 @@
     {
       "id": "beepop-web",
       "name": "BeePOP 智能作图平台",
-      "role": "深圳蜂智科技有限公司 · 前端",
+      "role": "深圳蜂智科技有限公司 · AI 应用与服务集成",
       "period": "2025.10 - 至今",
       "description": "面向电商卖家的 AI 商品图与 Amazon Listing 文案 SaaS。Vue3 产品站覆盖生图画布、文案工作流、订阅积分与团队协作，线上 app.beepop.ai。",
       "stack": ["Vue3", "TypeScript", "Vite", "Rolldown", "Pinia", "Tailwind CSS", "shadcn-vue", "Konva", "vue-i18n", "Protobuf", "Dodo", "PostHog"],
@@ -278,9 +308,9 @@
     {
       "id": "beepop-official",
       "name": "BeePOP 官方网站",
-      "role": "深圳蜂智科技有限公司 · 前端",
+      "role": "深圳蜂智科技有限公司 · 全栈开发",
       "period": "2026.04 - 至今",
-      "description": "BeePOP 多语言营销站。React 19 + Next.js 16 App Router 承载首页、定价、Blog、Use Cases 与文档，CMS 运营内容，并把流量带归因参数导到 app.beepop.ai。",
+      "description": "BeePOP 多语言营销站。React 19 + Next.js 16 App Router 承载首页、定价、Blog、Use Cases 与文档，Payload CMS 管理运营内容，官网通过归因参数将流量导入 app.beepop.ai。",
       "stack": ["Next.js 16", "React 19", "TypeScript", "Tailwind CSS", "next-intl", "Payload CMS", "Fumadocs", "PostHog", "GA4"],
       "highlights": [
         "8 语言营销站 + 国际 beepop.ai / 国内 beepop.net 双域名策略",
@@ -317,10 +347,10 @@
       "role": "独立负责多端",
       "period": "2024.11 - 2025.10",
       "description": "税局数据一键抓取，生成可溯源 PDF 风险报告。PC 用 Nuxt4 做 SEO 与首屏，H5 用 UniApp，Monorepo 共用 TS / Pinia / UnoCSS。",
-      "stack": ["Monorepo", "UniApp", "Nuxt4", "Vite", "Wot-UI", "Element Plus", "UnoCSS", "Pinia"],
+      "stack": ["Monorepo", "UniApp", "Nuxt4", "Node.js", "Puppeteer", "WebSocket", "Vite", "Wot-UI", "Element Plus", "UnoCSS", "Pinia"],
       "highlights": [
         "双端一体：Nuxt4 负责 PC SEO，UniApp 输出 1.6M H5 包",
-        "Node18 + 静态 HTML + Puppeteer 无头渲染，平均 10s 出可溯源 PDF",
+        "Node.js 18 + Puppeteer 在服务端将静态 HTML 渲染为可溯源 PDF，平均 10 秒出件",
         "WebSocket 登录网关对接 QR / 短信双通道，状态推送零刷新",
         "共享 UnoCSS / TS / Pinia，两套应用一套状态与样式"
       ],
@@ -330,7 +360,7 @@
     },
     {
       "id": "crm",
-      "name": "智能 CRM 管理平台",
+      "name": "商界智能CRM管理平台",
       "role": "前端开发工程师",
       "period": "2023.04 - 2024.09",
       "description": "企业内部 CRM：客户、报销、订单与 AI 办公。用可配置表单和审批流吃下多类业务，并用权限裁剪差异功能。",

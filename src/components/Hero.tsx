@@ -65,7 +65,11 @@ export function Hero({ profile, social }: Props) {
             <div className="pointer-events-none absolute -top-20 -right-20 h-40 w-40 rounded-full bg-rose-400/10 blur-3xl" />
             <div className="pointer-events-none absolute -bottom-16 -left-16 h-32 w-32 rounded-full bg-amber-400/10 blur-3xl" />
 
-            <p className="relative text-sm leading-[1.8] text-body md:text-base">{profile.summary}</p>
+            <div className="relative space-y-4 text-sm leading-[1.8] text-body md:text-base">
+              {profile.summary.map((paragraph) => (
+                <p key={paragraph}>{paragraph}</p>
+              ))}
+            </div>
 
             <div className="no-print relative mt-8 flex flex-wrap gap-3">
               {social.github && (

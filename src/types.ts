@@ -9,7 +9,7 @@ export interface Profile {
   salary: string;
   intents: string[];
   politicalStatus?: string;
-  summary: string;
+  summary: string[];
 }
 
 export interface Stat {

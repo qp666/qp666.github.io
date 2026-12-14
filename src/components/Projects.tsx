@@ -15,7 +15,7 @@ export function Projects({ projects }: Props) {
   return (
     <section id="projects" className="scroll-mt-24 py-16 md:py-20 print-break">
       <div className="section-wrap">
-        <SectionHeader index="05" title="核心项目" subtitle="9 个代表性项目 · 电商 AI 作图 · 税务 AI · UniApp 多端" />
+        <SectionHeader index="05" title="工作项目" subtitle="9 个代表性项目 · 电商 AI 作图 · 税务 AI · UniApp 多端" />
 
         <div className="space-y-3">
           {projects.map((project, i) => {

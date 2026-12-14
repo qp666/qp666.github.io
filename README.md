@@ -18,7 +18,7 @@ pnpm build    # 输出到 dist/
 pnpm preview
 ```
 
-简历正文在 `src/data/resume-2026.json`，改完刷新即可。PDF 文件放在 `public/`，站点内「下载 PDF」会下载 `卿鹏-前端开发工程师.pdf`。
+简历正文在 `src/data/resume-2026.json`，改完刷新即可。下载版源文件为 `public/resume.pdf`，站点内「下载 PDF」会保存为 `卿鹏-AI全栈开发工程师.pdf`。
 
 ## 部署
 
